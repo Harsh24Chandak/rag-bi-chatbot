@@ -1,0 +1,10 @@
+.env
+venv/
+__pycache__/
+*.pyc
+vectorstore/
+data/olist_*.csv
+data/ecommerce.db
+notebooks/.ipynb_checkpoints/
+*.ipynb_checkpoints
+logs/

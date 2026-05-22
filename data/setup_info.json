@@ -1,0 +1,15 @@
+{
+  "database_path": "../data/ecommerce.db",
+  "vectorstore_path": "../vectorstore",
+  "reviews_embedded": 5000,
+  "embedding_model": "all-MiniLM-L6-v2",
+  "embedding_dims": 384,
+  "tables": [
+    "orders",
+    "customers",
+    "order_items",
+    "products",
+    "payments",
+    "sellers"
+  ]
+}
